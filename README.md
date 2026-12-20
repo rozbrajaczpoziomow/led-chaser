@@ -1,9 +1,6 @@
 # LED chaser
 idk what to put here
 
-![PCB front](front.png)  
-![PCB back](back.png)  
-
 ## Parts + cost
 [NE555](https://www.mouser.pl/en/ProductDetail/Texas-Instruments/NE555P) ~0.5 EUR  
 [CD4017](https://www.mouser.pl/en/ProductDetail/Texas-Instruments/CD4017BE) - ~1.2 EUR  
