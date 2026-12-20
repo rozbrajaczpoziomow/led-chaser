@@ -1,5 +1,8 @@
 # LED chaser
-idk what to put here
+LED chaser thingy made as part of an Advent calendar
+
+![PCB front](front.png)  
+![PCB back](back.png)  
 
 ## Parts + cost
 [NE555](https://www.mouser.pl/en/ProductDetail/Texas-Instruments/NE555P) ~0.5 EUR  
